@@ -1,0 +1,17 @@
+{
+  "name": "clip-transcript-index",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Embed LiveCut per-clip transcripts with gemini-embedding-001 and store them in Qdrant",
+  "main": "index.js",
+  "scripts": {
+    "dry": "node index.js dry",
+    "index": "node index.js index",
+    "watch": "node index.js watch",
+    "search": "node index.js search"
+  },
+  "dependencies": {
+    "@google/genai": "^1.52.0",
+    "pg": "^8.11.3"
+  }
+}
